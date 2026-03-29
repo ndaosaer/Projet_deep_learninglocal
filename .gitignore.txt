@@ -1,0 +1,15 @@
+# Données
+data/
+
+# Checkpoints et sorties générées
+Saer/outputs/checkpoints/
+Saer/outputs/generated_images/
+Saer/outputs/metrics/
+
+# Python
+__pycache__/
+*.pyc
+*.pth
+
+# Jupyter
+.ipynb_checkpoints/
