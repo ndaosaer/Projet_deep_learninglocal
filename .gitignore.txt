@@ -1,10 +1,13 @@
+@"
 # Données
 data/
 
-# Checkpoints et sorties générées
-Saer/outputs/checkpoints/
-Saer/outputs/generated_images/
-Saer/outputs/metrics/
+# Outputs et archives
+Saer/outputs/
+*.zip
+
+# Cache HuggingFace
+**/cache-*.arrow
 
 # Python
 __pycache__/
@@ -13,3 +16,4 @@ __pycache__/
 
 # Jupyter
 .ipynb_checkpoints/
+"@ | Set-Content .gitignore -Encoding UTF8
